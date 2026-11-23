@@ -1,0 +1,241 @@
+course,teacher,section,students,sessions
+DAA,Faculty_CSE_01_01,CSE-S01,38,2
+Operating Systems,Faculty_CSE_01_02,CSE-S01,38,2
+Computer Networks,Faculty_CSE_01_03,CSE-S01,38,2
+Database Systems,Faculty_CSE_01_04,CSE-S01,38,2
+Machine Learning,Faculty_CSE_01_05,CSE-S01,38,2
+Digital Electronics,Faculty_ECE_01_01,ECE-S01,45,2
+Signals and Systems,Faculty_ECE_01_02,ECE-S01,45,2
+Microprocessors,Faculty_ECE_01_03,ECE-S01,45,2
+Communication Systems,Faculty_ECE_01_04,ECE-S01,45,2
+VLSI Design,Faculty_ECE_01_05,ECE-S01,45,2
+Thermodynamics,Faculty_ME_01_01,ME-S01,52,2
+Fluid Mechanics,Faculty_ME_01_02,ME-S01,52,2
+Manufacturing,Faculty_ME_01_03,ME-S01,52,2
+Machine Design,Faculty_ME_01_04,ME-S01,52,2
+Engineering Materials,Faculty_ME_01_05,ME-S01,52,2
+Structural Analysis,Faculty_CE_01_01,CE-S01,59,2
+Surveying,Faculty_CE_01_02,CE-S01,59,2
+Geotechnical Engineering,Faculty_CE_01_03,CE-S01,59,2
+Transportation Engineering,Faculty_CE_01_04,CE-S01,59,2
+Concrete Technology,Faculty_CE_01_05,CE-S01,59,2
+Power Systems,Faculty_EE_01_01,EE-S01,40,2
+Electrical Machines,Faculty_EE_01_02,EE-S01,40,2
+Control Systems,Faculty_EE_01_03,EE-S01,40,2
+Power Electronics,Faculty_EE_01_04,EE-S01,40,2
+Circuit Theory,Faculty_EE_01_05,EE-S01,40,2
+Marketing Management,Faculty_BBA_01_01,BBA-S01,47,2
+Financial Accounting,Faculty_BBA_01_02,BBA-S01,47,2
+Business Statistics,Faculty_BBA_01_03,BBA-S01,47,2
+Operations Management,Faculty_BBA_01_04,BBA-S01,47,2
+Business Law,Faculty_BBA_01_05,BBA-S01,47,2
+Strategic Management,Faculty_MBA_01_01,MBA-S01,54,2
+Corporate Finance,Faculty_MBA_01_02,MBA-S01,54,2
+Business Analytics,Faculty_MBA_01_03,MBA-S01,54,2
+Human Resource Management,Faculty_MBA_01_04,MBA-S01,54,2
+Supply Chain Management,Faculty_MBA_01_05,MBA-S01,54,2
+Constitutional Law,Faculty_LAW_01_01,LAW-S01,61,2
+Contract Law,Faculty_LAW_01_02,LAW-S01,61,2
+Criminal Law,Faculty_LAW_01_03,LAW-S01,61,2
+Legal Research,Faculty_LAW_01_04,LAW-S01,61,2
+Administrative Law,Faculty_LAW_01_05,LAW-S01,61,2
+Design Thinking,Faculty_DES_01_01,DES-S01,42,2
+Visual Communication,Faculty_DES_01_02,DES-S01,42,2
+User Experience,Faculty_DES_01_03,DES-S01,42,2
+Product Design,Faculty_DES_01_04,DES-S01,42,2
+Design Research,Faculty_DES_01_05,DES-S01,42,2
+Biochemistry,Faculty_BIO_01_01,BIO-S01,49,2
+Genetics,Faculty_BIO_01_02,BIO-S01,49,2
+Microbiology,Faculty_BIO_01_03,BIO-S01,49,2
+Molecular Biology,Faculty_BIO_01_04,BIO-S01,49,2
+Bioinformatics,Faculty_BIO_01_05,BIO-S01,49,2
+Organic Chemistry,Faculty_CHE_01_01,CHE-S01,56,2
+Physical Chemistry,Faculty_CHE_01_02,CHE-S01,56,2
+Analytical Chemistry,Faculty_CHE_01_03,CHE-S01,56,2
+Inorganic Chemistry,Faculty_CHE_01_04,CHE-S01,56,2
+Chemical Engineering,Faculty_CHE_01_05,CHE-S01,56,2
+Reservoir Engineering,Faculty_PET_01_01,PET-S01,63,2
+Drilling Engineering,Faculty_PET_01_02,PET-S01,63,2
+Petroleum Geology,Faculty_PET_01_03,PET-S01,63,2
+Production Engineering,Faculty_PET_01_04,PET-S01,63,2
+Well Logging,Faculty_PET_01_05,PET-S01,63,2
+DAA,Faculty_CSE_02_01,CSE-S02,44,2
+Operating Systems,Faculty_CSE_02_02,CSE-S02,44,2
+Computer Networks,Faculty_CSE_02_03,CSE-S02,44,2
+Database Systems,Faculty_CSE_02_04,CSE-S02,44,2
+Machine Learning,Faculty_CSE_02_05,CSE-S02,44,2
+Digital Electronics,Faculty_ECE_02_01,ECE-S02,51,2
+Signals and Systems,Faculty_ECE_02_02,ECE-S02,51,2
+Microprocessors,Faculty_ECE_02_03,ECE-S02,51,2
+Communication Systems,Faculty_ECE_02_04,ECE-S02,51,2
+VLSI Design,Faculty_ECE_02_05,ECE-S02,51,2
+Thermodynamics,Faculty_ME_02_01,ME-S02,58,2
+Fluid Mechanics,Faculty_ME_02_02,ME-S02,58,2
+Manufacturing,Faculty_ME_02_03,ME-S02,58,2
+Machine Design,Faculty_ME_02_04,ME-S02,58,2
+Engineering Materials,Faculty_ME_02_05,ME-S02,58,2
+Structural Analysis,Faculty_CE_02_01,CE-S02,39,2
+Surveying,Faculty_CE_02_02,CE-S02,39,2
+Geotechnical Engineering,Faculty_CE_02_03,CE-S02,39,2
+Transportation Engineering,Faculty_CE_02_04,CE-S02,39,2
+Concrete Technology,Faculty_CE_02_05,CE-S02,39,2
+Power Systems,Faculty_EE_02_01,EE-S02,46,2
+Electrical Machines,Faculty_EE_02_02,EE-S02,46,2
+Control Systems,Faculty_EE_02_03,EE-S02,46,2
+Power Electronics,Faculty_EE_02_04,EE-S02,46,2
+Circuit Theory,Faculty_EE_02_05,EE-S02,46,2
+Marketing Management,Faculty_BBA_02_01,BBA-S02,53,2
+Financial Accounting,Faculty_BBA_02_02,BBA-S02,53,2
+Business Statistics,Faculty_BBA_02_03,BBA-S02,53,2
+Operations Management,Faculty_BBA_02_04,BBA-S02,53,2
+Business Law,Faculty_BBA_02_05,BBA-S02,53,2
+Strategic Management,Faculty_MBA_02_01,MBA-S02,60,2
+Corporate Finance,Faculty_MBA_02_02,MBA-S02,60,2
+Business Analytics,Faculty_MBA_02_03,MBA-S02,60,2
+Human Resource Management,Faculty_MBA_02_04,MBA-S02,60,2
+Supply Chain Management,Faculty_MBA_02_05,MBA-S02,60,2
+Constitutional Law,Faculty_LAW_02_01,LAW-S02,41,2
+Contract Law,Faculty_LAW_02_02,LAW-S02,41,2
+Criminal Law,Faculty_LAW_02_03,LAW-S02,41,2
+Legal Research,Faculty_LAW_02_04,LAW-S02,41,2
+Administrative Law,Faculty_LAW_02_05,LAW-S02,41,2
+Design Thinking,Faculty_DES_02_01,DES-S02,48,2
+Visual Communication,Faculty_DES_02_02,DES-S02,48,2
+User Experience,Faculty_DES_02_03,DES-S02,48,2
+Product Design,Faculty_DES_02_04,DES-S02,48,2
+Design Research,Faculty_DES_02_05,DES-S02,48,2
+Biochemistry,Faculty_BIO_02_01,BIO-S02,55,2
+Genetics,Faculty_BIO_02_02,BIO-S02,55,2
+Microbiology,Faculty_BIO_02_03,BIO-S02,55,2
+Molecular Biology,Faculty_BIO_02_04,BIO-S02,55,2
+Bioinformatics,Faculty_BIO_02_05,BIO-S02,55,2
+Organic Chemistry,Faculty_CHE_02_01,CHE-S02,62,2
+Physical Chemistry,Faculty_CHE_02_02,CHE-S02,62,2
+Analytical Chemistry,Faculty_CHE_02_03,CHE-S02,62,2
+Inorganic Chemistry,Faculty_CHE_02_04,CHE-S02,62,2
+Chemical Engineering,Faculty_CHE_02_05,CHE-S02,62,2
+Reservoir Engineering,Faculty_PET_02_01,PET-S02,43,2
+Drilling Engineering,Faculty_PET_02_02,PET-S02,43,2
+Petroleum Geology,Faculty_PET_02_03,PET-S02,43,2
+Production Engineering,Faculty_PET_02_04,PET-S02,43,2
+Well Logging,Faculty_PET_02_05,PET-S02,43,2
+DAA,Faculty_CSE_03_01,CSE-S03,50,2
+Operating Systems,Faculty_CSE_03_02,CSE-S03,50,2
+Computer Networks,Faculty_CSE_03_03,CSE-S03,50,2
+Database Systems,Faculty_CSE_03_04,CSE-S03,50,2
+Machine Learning,Faculty_CSE_03_05,CSE-S03,50,2
+Digital Electronics,Faculty_ECE_03_01,ECE-S03,57,2
+Signals and Systems,Faculty_ECE_03_02,ECE-S03,57,2
+Microprocessors,Faculty_ECE_03_03,ECE-S03,57,2
+Communication Systems,Faculty_ECE_03_04,ECE-S03,57,2
+VLSI Design,Faculty_ECE_03_05,ECE-S03,57,2
+Thermodynamics,Faculty_ME_03_01,ME-S03,38,2
+Fluid Mechanics,Faculty_ME_03_02,ME-S03,38,2
+Manufacturing,Faculty_ME_03_03,ME-S03,38,2
+Machine Design,Faculty_ME_03_04,ME-S03,38,2
+Engineering Materials,Faculty_ME_03_05,ME-S03,38,2
+Structural Analysis,Faculty_CE_03_01,CE-S03,45,2
+Surveying,Faculty_CE_03_02,CE-S03,45,2
+Geotechnical Engineering,Faculty_CE_03_03,CE-S03,45,2
+Transportation Engineering,Faculty_CE_03_04,CE-S03,45,2
+Concrete Technology,Faculty_CE_03_05,CE-S03,45,2
+Power Systems,Faculty_EE_03_01,EE-S03,52,2
+Electrical Machines,Faculty_EE_03_02,EE-S03,52,2
+Control Systems,Faculty_EE_03_03,EE-S03,52,2
+Power Electronics,Faculty_EE_03_04,EE-S03,52,2
+Circuit Theory,Faculty_EE_03_05,EE-S03,52,2
+Marketing Management,Faculty_BBA_03_01,BBA-S03,59,2
+Financial Accounting,Faculty_BBA_03_02,BBA-S03,59,2
+Business Statistics,Faculty_BBA_03_03,BBA-S03,59,2
+Operations Management,Faculty_BBA_03_04,BBA-S03,59,2
+Business Law,Faculty_BBA_03_05,BBA-S03,59,2
+Strategic Management,Faculty_MBA_03_01,MBA-S03,40,2
+Corporate Finance,Faculty_MBA_03_02,MBA-S03,40,2
+Business Analytics,Faculty_MBA_03_03,MBA-S03,40,2
+Human Resource Management,Faculty_MBA_03_04,MBA-S03,40,2
+Supply Chain Management,Faculty_MBA_03_05,MBA-S03,40,2
+Constitutional Law,Faculty_LAW_03_01,LAW-S03,47,2
+Contract Law,Faculty_LAW_03_02,LAW-S03,47,2
+Criminal Law,Faculty_LAW_03_03,LAW-S03,47,2
+Legal Research,Faculty_LAW_03_04,LAW-S03,47,2
+Administrative Law,Faculty_LAW_03_05,LAW-S03,47,2
+Design Thinking,Faculty_DES_03_01,DES-S03,54,2
+Visual Communication,Faculty_DES_03_02,DES-S03,54,2
+User Experience,Faculty_DES_03_03,DES-S03,54,2
+Product Design,Faculty_DES_03_04,DES-S03,54,2
+Design Research,Faculty_DES_03_05,DES-S03,54,2
+Biochemistry,Faculty_BIO_03_01,BIO-S03,61,2
+Genetics,Faculty_BIO_03_02,BIO-S03,61,2
+Microbiology,Faculty_BIO_03_03,BIO-S03,61,2
+Molecular Biology,Faculty_BIO_03_04,BIO-S03,61,2
+Bioinformatics,Faculty_BIO_03_05,BIO-S03,61,2
+Organic Chemistry,Faculty_CHE_03_01,CHE-S03,42,2
+Physical Chemistry,Faculty_CHE_03_02,CHE-S03,42,2
+Analytical Chemistry,Faculty_CHE_03_03,CHE-S03,42,2
+Inorganic Chemistry,Faculty_CHE_03_04,CHE-S03,42,2
+Chemical Engineering,Faculty_CHE_03_05,CHE-S03,42,2
+Reservoir Engineering,Faculty_PET_03_01,PET-S03,49,2
+Drilling Engineering,Faculty_PET_03_02,PET-S03,49,2
+Petroleum Geology,Faculty_PET_03_03,PET-S03,49,2
+Production Engineering,Faculty_PET_03_04,PET-S03,49,2
+Well Logging,Faculty_PET_03_05,PET-S03,49,2
+DAA,Faculty_CSE_04_01,CSE-S04,56,2
+Operating Systems,Faculty_CSE_04_02,CSE-S04,56,2
+Computer Networks,Faculty_CSE_04_03,CSE-S04,56,2
+Database Systems,Faculty_CSE_04_04,CSE-S04,56,2
+Machine Learning,Faculty_CSE_04_05,CSE-S04,56,2
+Digital Electronics,Faculty_ECE_04_01,ECE-S04,63,2
+Signals and Systems,Faculty_ECE_04_02,ECE-S04,63,2
+Microprocessors,Faculty_ECE_04_03,ECE-S04,63,2
+Communication Systems,Faculty_ECE_04_04,ECE-S04,63,2
+VLSI Design,Faculty_ECE_04_05,ECE-S04,63,2
+Thermodynamics,Faculty_ME_04_01,ME-S04,44,2
+Fluid Mechanics,Faculty_ME_04_02,ME-S04,44,2
+Manufacturing,Faculty_ME_04_03,ME-S04,44,2
+Machine Design,Faculty_ME_04_04,ME-S04,44,2
+Engineering Materials,Faculty_ME_04_05,ME-S04,44,2
+Structural Analysis,Faculty_CE_04_01,CE-S04,51,2
+Surveying,Faculty_CE_04_02,CE-S04,51,2
+Geotechnical Engineering,Faculty_CE_04_03,CE-S04,51,2
+Transportation Engineering,Faculty_CE_04_04,CE-S04,51,2
+Concrete Technology,Faculty_CE_04_05,CE-S04,51,2
+Power Systems,Faculty_EE_04_01,EE-S04,58,2
+Electrical Machines,Faculty_EE_04_02,EE-S04,58,2
+Control Systems,Faculty_EE_04_03,EE-S04,58,2
+Power Electronics,Faculty_EE_04_04,EE-S04,58,2
+Circuit Theory,Faculty_EE_04_05,EE-S04,58,2
+Marketing Management,Faculty_BBA_04_01,BBA-S04,39,2
+Financial Accounting,Faculty_BBA_04_02,BBA-S04,39,2
+Business Statistics,Faculty_BBA_04_03,BBA-S04,39,2
+Operations Management,Faculty_BBA_04_04,BBA-S04,39,2
+Business Law,Faculty_BBA_04_05,BBA-S04,39,2
+Strategic Management,Faculty_MBA_04_01,MBA-S04,46,2
+Corporate Finance,Faculty_MBA_04_02,MBA-S04,46,2
+Business Analytics,Faculty_MBA_04_03,MBA-S04,46,2
+Human Resource Management,Faculty_MBA_04_04,MBA-S04,46,2
+Supply Chain Management,Faculty_MBA_04_05,MBA-S04,46,2
+Constitutional Law,Faculty_LAW_04_01,LAW-S04,53,2
+Contract Law,Faculty_LAW_04_02,LAW-S04,53,2
+Criminal Law,Faculty_LAW_04_03,LAW-S04,53,2
+Legal Research,Faculty_LAW_04_04,LAW-S04,53,2
+Administrative Law,Faculty_LAW_04_05,LAW-S04,53,2
+Design Thinking,Faculty_DES_04_01,DES-S04,60,2
+Visual Communication,Faculty_DES_04_02,DES-S04,60,2
+User Experience,Faculty_DES_04_03,DES-S04,60,2
+Product Design,Faculty_DES_04_04,DES-S04,60,2
+Design Research,Faculty_DES_04_05,DES-S04,60,2
+Biochemistry,Faculty_BIO_04_01,BIO-S04,41,2
+Genetics,Faculty_BIO_04_02,BIO-S04,41,2
+Microbiology,Faculty_BIO_04_03,BIO-S04,41,2
+Molecular Biology,Faculty_BIO_04_04,BIO-S04,41,2
+Bioinformatics,Faculty_BIO_04_05,BIO-S04,41,2
+Organic Chemistry,Faculty_CHE_04_01,CHE-S04,48,2
+Physical Chemistry,Faculty_CHE_04_02,CHE-S04,48,2
+Analytical Chemistry,Faculty_CHE_04_03,CHE-S04,48,2
+Inorganic Chemistry,Faculty_CHE_04_04,CHE-S04,48,2
+Chemical Engineering,Faculty_CHE_04_05,CHE-S04,48,2
+Reservoir Engineering,Faculty_PET_04_01,PET-S04,55,2
+Drilling Engineering,Faculty_PET_04_02,PET-S04,55,2
+Petroleum Geology,Faculty_PET_04_03,PET-S04,55,2
+Production Engineering,Faculty_PET_04_04,PET-S04,55,2
+Well Logging,Faculty_PET_04_05,PET-S04,55,2
